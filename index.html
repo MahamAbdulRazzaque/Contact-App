@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Contact Us</h1>
+        <form action="/submit" method="POST">
+          <input type="text" name="name" placeholder="Your Name" required>
+          <input type="email" name="email" placeholder="Your Email" required>
+          <textarea name="message" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+
+      <style>
+        * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+        }
+    
+        body {
+          font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+          background: linear-gradient(to right, #b18af8 , pink , #8d6de5);
+          min-height: 100vh;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          padding: 20px;
+        }
+    
+        .container {
+          background-color: rgb(202, 152, 226);
+          padding: 40px 30px;
+          border-radius: 20px;
+          box-shadow: 0 10px 30px rgba(251, 28, 154, 0.2);
+          max-width: 500px;
+          width: 100%;
+          text-align: center;
+        }
+    
+        .container h1 {
+          margin-bottom: 25px;
+          color: #333;
+          font-size: 32px;
+        }
+    
+        form input,
+        form textarea {
+          width: 100%;
+          padding: 15px;
+          margin-bottom: 20px;
+          border: 2px solid #a9a8a8;
+          border-radius: 12px;
+          font-size: 16px;
+          transition: all 0.3s ease;
+        }
+    
+        form input:focus,
+        form textarea:focus {
+          border-color: #f098ff;
+          outline: none;
+          box-shadow: 0 0 5px #fd9aff70;
+        }
+    
+        form textarea {
+          resize: vertical;
+          height: 150px;
+        }
+    
+        button {
+          background-color: #ff7dee;
+          font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+          color: rgb(38, 38, 38);
+          padding: 15px 30px;
+          font-size: 20px;
+          border: none;
+          border-radius: 12px;
+          cursor: pointer;
+          transition: 0.3s ease;
+        }
+    
+        button:hover {
+          background-color: #ffa0ec;
+          transform: scale(1.05);
+        }
+      </style>
+</body>
+</html>
